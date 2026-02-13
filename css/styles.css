@@ -1,0 +1,78 @@
+/*............ TAGS .........*/
+body {
+  background-color: #fbfbfb;
+  text-align: center;
+}
+a{
+  text-decoration: none;
+}
+hr{
+  border-style: dotted none none ;
+  border-color: #305973;
+  border-width:5px;
+  width: 5%;
+  opacity: 0.5;
+  padding: 15px 0 15px 0;
+}
+h1{
+  color: #16474c;
+}
+
+
+
+table{
+  text-align: justify;
+
+}
+button{
+  color:black  ;
+  background-color: #fbfbfb;
+  border: 1px;
+  border-radius: 15px;
+  border-style: inset;
+  border-color: #77665c;
+  width: 90px;
+  height:30px;
+  font-family: sans-serif;
+
+
+}
+
+/*............ CLASSES .........*/
+
+.hclinks{
+  margin: auto;
+}
+
+.skills-rating{
+  margin: auto;
+}
+
+.contactpage{
+  width:50%;
+  margin: auto;
+}
+.skillsdiv{
+  padding-bottom:15px;
+}
+
+/*............ IDs .........*/
+#coverp{
+  color: #77665c;
+}
+#contactlink{
+  margin-left: 25px;
+}
+#Hobbieslink{
+  margin-right: 25px;
+}
+/*............ PSEUDO CLASSES .........*/
+a:hover {
+  color: #16474c;
+}
+button:hover{
+  background-color: #16474c ;
+  cursor: grab;
+  color: #fbfbfb;
+  opacity: 0.63;
+}
